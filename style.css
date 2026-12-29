@@ -91,6 +91,17 @@ pre{margin:.6rem 0;padding:1rem;background:var(--panel);border:1px solid var(--l
 dl{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:.6rem 1.5rem;align-content:start}
 dt{color:var(--muted)}dd{margin:0}
 .big{font-size:clamp(1.2rem,3.6vw,1.9rem);font-weight:400;letter-spacing:-.03em;overflow-wrap:anywhere}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;max-width:52rem}
+.form>.meta,.wide{grid-column:1/-1}
+.form label{display:block}
+.form input:not(.trap),.form select,.form textarea{display:block;width:100%;margin-top:.4rem;padding:.75rem .9rem;border:1px solid #767676;border-radius:0;background:var(--bg);color:var(--ink);font:inherit}
+.form select{height:3.25rem}
+.form textarea{resize:vertical}
+.form .btn:disabled{opacity:.6;cursor:default}
+.trap{display:none}
+.status{margin:1rem 0;font-weight:600}
+.status:empty{display:none}
+.status+.meta{margin-top:1rem}
 .foot{border-top:1px solid var(--line);padding:1.75rem 0 2.5rem;color:var(--muted);font-size:.95rem}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem}
 
@@ -108,6 +119,7 @@ html{scroll-padding-top:7rem}
 .stats li,.tiles li{padding:1.1rem}
 .places li{padding:1.5rem 1.1rem;font-size:1.1rem}
 .right{text-align:left}
+.form{grid-template-columns:minmax(0,1fr)}
 .split,.pub{grid-template-columns:minmax(0,1fr)}
 dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:.8rem}
 section.wrap{padding-top:2.5rem;padding-bottom:2.5rem}

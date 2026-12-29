@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src https://api.web3forms.com; base-uri 'none'; form-action https://api.web3forms.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Contact | Nasib Khadka</title>
 <meta name="description" content="How to contact Nasib Khadka about research or engineering work.">
@@ -30,9 +30,29 @@
 <button class="theme" type="button" aria-label="Switch between light and dark theme"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
 </div></header>
 <main id="main">
-<div class="wrap page-head"><h1>Contact</h1><p>Email is the best way to reach me about research, engineering work or any of my papers.</p></div>
-<section class="wrap"><p class="big"><a href="mailto:nasibkhadka99@gmail.com">nasibkhadka99@gmail.com</a></p>
-<p class="more">I am also on <a href="https://scholar.google.com/citations?user=mvpVfmYAAAAJ">Google Scholar</a> and <a href="https://github.com/nasibkhadka">GitHub</a>.</p></section>
+<div class="wrap page-head"><h1>Contact</h1><p>Write to me about research, engineering work or any of my papers.</p></div>
+<section class="wrap split">
+<div><h2>Send a message</h2></div>
+<form class="form" id="contact" action="https://api.web3forms.com/submit" method="post">
+<input type="hidden" name="access_key" value="1637d79a-ca27-46b2-8034-0f5e5b1e73f6">
+<input type="hidden" name="subject" value="New message from nasibkhadka.com.np">
+<input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="meta">All fields are required.</p>
+<label>Name<input type="text" name="name" autocomplete="name" maxlength="100" required></label>
+<label>Organization<input type="text" name="organization" autocomplete="organization" maxlength="150" required></label>
+<label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+<label>Reason for contact<select name="reason" required><option value="">Choose a reason</option><option>Research collaboration</option><option>Question about a paper</option><option>Job or consulting opportunity</option><option>Peer review or event invitation</option><option>Other</option></select></label>
+<label class="wide">Message<textarea name="message" rows="7" maxlength="5000" required></textarea></label>
+<div class="wide"><button class="btn fill" type="submit">Send message</button>
+<p class="status" role="status"></p>
+<p class="meta">Your message is delivered to my email by Web3Forms.</p></div>
+</form>
+</section>
+<section class="wrap split">
+<h2>Other ways to reach me</h2>
+<div><p class="big"><a href="mailto:nasibkhadka99@gmail.com">nasibkhadka99@gmail.com</a></p>
+<p class="more">I am also on <a href="https://scholar.google.com/citations?user=mvpVfmYAAAAJ">Google Scholar</a> and <a href="https://github.com/nasibkhadka">GitHub</a>.</p></div>
+</section>
 </main>
 <footer class="foot"><div class="wrap"><span>Nasib Khadka</span><a href="https://github.com/nasibkhadka">GitHub</a></div></footer>
 </body>
