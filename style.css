@@ -99,6 +99,7 @@ dt{color:var(--muted)}dd{margin:0}
 .form textarea{resize:vertical}
 .form .btn:disabled{opacity:.6;cursor:default}
 .trap{display:none}
+.h-captcha{min-height:5rem;margin-bottom:1rem}
 .status{margin:1rem 0;font-weight:600}
 .status:empty{display:none}
 .status+.meta{margin-top:1rem}
