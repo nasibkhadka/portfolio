@@ -42,10 +42,11 @@ button{font:inherit;cursor:pointer}
 .hero{background:#1a100b url(assets/hero.svg) 60% 100%/cover;color:#fff;min-height:min(50rem,calc(100vh - 4.5rem));padding:5.5rem 0}
 .hero h1{font-size:clamp(3.6rem,10vw,8rem);line-height:.95;letter-spacing:-.045em}
 .hero .lead{font-size:clamp(1.3rem,2.6vw,2rem);line-height:1.25;letter-spacing:-.02em;max-width:24em;margin-top:1.5rem}
-.verse{margin:0}
-.verse [lang=sa]{font-family:"Kohinoor Devanagari","Noto Sans Devanagari","Nirmala UI","Devanagari Sangam MN",Mangal,sans-serif;font-size:clamp(1.75rem,4.4vw,3.6rem);line-height:1.5}
+@font-face{font-family:Amita;src:url(assets/fonts/Amita-Regular.ttf) format("truetype");font-display:swap}
+.verse{margin:0;font-family:Amita,"Kohinoor Devanagari","Noto Sans Devanagari","Nirmala UI",sans-serif}
+.verse [lang=sa]{font-size:clamp(2.2rem,6.4vw,5.5rem);line-height:1.5}
 .verse span{display:block}
-.meaning{font-size:.9rem;line-height:1.5;max-width:32em;margin-top:1.25rem}
+.meaning{font-size:1.35rem;line-height:1.5;margin-top:1.25rem}
 .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
 .feature{display:grid;grid-template-columns:1fr 1fr;gap:2.75rem;margin-top:2.75rem}
 .feature>div{align-self:end;max-width:24rem;padding-bottom:1rem}
